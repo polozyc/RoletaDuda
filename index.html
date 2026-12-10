@@ -102,7 +102,7 @@ async function spin(){
   try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume()}catch(e){}
   const target=Math.ceil(rot/360)*360+360*7+((360-Y*SEG)%360);
   say(tries?"Ok... vamos tentar de novo 🙄":"Girando... 🥁");
-  const msgs=[[2200,"Analisando quem te ama de verdade..."],[4500,"Conferindo o saldo bancário dos amigos..."],[6600,"Ai meu Deus, tá parando..."]];
+  const msgs=[[2200,"Analisando quem gosta de você de verdade..."],[4500,"Conferindo o saldo bancário dos amigos..."],[6600,"Ai meu Deus, tá parando..."]];
   const timers=msgs.map(([t,m])=>setTimeout(say,t,m));
   // para quase no Yan, finge que acabou e escorrega pra ele
   await turn(target-(SEG/2+3.5),8500,p=>1-Math.pow(1-p,4));
